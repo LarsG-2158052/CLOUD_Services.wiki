@@ -2,6 +2,8 @@
 
 This project implements a gRPC-based message service using C#. The server facilitates the exchange of messages between clients, managing user streams and message persistence. The client communicates with the server using the gRPC protocol to send and receive messages. 
 
+The server uses the gRPC web middleware from .NET, and handles both normal gRPC clients and web based clients.
+
 # Message Service Implementation
 
 The MessageServiceImplementation class serves as the core component of the server. It extends MessageService.MessageServiceBase and provides implementations for two gRPC service methods: sendMessageToUser and openMessageStream.
