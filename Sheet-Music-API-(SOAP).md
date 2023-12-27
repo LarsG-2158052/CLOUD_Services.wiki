@@ -35,6 +35,9 @@ The port (5050) can be changed to any available port, but remember to change the
 The API is accesed by making a post request to the following: \
 `http://localhost:5050/SheetMusicAPI.php` 
 
+The wsdl file is viewable via: \
+`http://localhost:5050/SheetMusicAPI.php?wsdl`
+
 The response contains a json encoded string.
 
 ### storeMusic
