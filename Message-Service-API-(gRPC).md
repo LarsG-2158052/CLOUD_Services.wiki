@@ -22,10 +22,6 @@ To run the server, make sure to install all dependencies, then run the following
 dotnet run
 ```
 
-# Group Message Service Implementation
-
-TODO
-
 # C# Client Implementation
 
 This C# client implementation initializes a gRPC channel, sets up the client, and opens a stream for incoming messages. Users can interact with the server by sending messages to each other. 
