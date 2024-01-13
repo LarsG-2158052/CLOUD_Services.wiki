@@ -18,7 +18,7 @@ This method is called when a client opens a stream to listen for incoming messag
 
 To run the server, make sure to install all dependencies, then run the following command:
 
-```command
+```console
 dotnet run
 ```
 
